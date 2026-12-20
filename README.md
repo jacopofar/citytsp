@@ -4,10 +4,11 @@ This package does __geocoding__ and finds an approximate solution to the
 Traveling Salesman Problem on a small area __by car__ (a city or a bit more)
 considering maximum speeds, road surfaces and traffic lights.
 
-It was built for a practical case on the city of Milan, Italy, but should work
-pretty much everywhere. Geocoding is done internally in Italian, English and
-German assuming street names. You can use an external geocoder for other
-languages, or open a PR.
+It was built for a [practical case](https://github.com/jacopofar/milanotsp)
+on the city of Milan, Italy, but should work pretty much everywhere.
+Geocoding is done internally in Italian, English and German assuming clear
+street names.
+You can use an external geocoder for other languages, or open a PR.
 
 It builds a compact road graph from an OpenStreetMap PBF extract, geocode
 addresses against it, and solve approximate TSP routes over the graph.
